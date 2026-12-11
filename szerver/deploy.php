@@ -11,9 +11,9 @@
  * Galériákhoz, képekhez, e-mail címhez, .htaccess-hez nem nyúl.
  */
 
-$HOME   = dirname(__DIR__);                       // /home/akulcsos2026
+$HOME   = dirname(__DIR__);                       // <tárhely saját mappája>
 $PUB    = $HOME . '/public_html';
-$BASE   = __DIR__;                                // /home/akulcsos2026/akulcsos-deploy
+$BASE   = __DIR__;                                // <tárhely saját mappája>/akulcsos-deploy
 $RAW    = 'https://raw.githubusercontent.com/Pi33r/akulcsos-feltoltes/main/';
 $DONE   = $BASE . '/kesz.txt';
 $LOG    = $BASE . '/naplo.log';
