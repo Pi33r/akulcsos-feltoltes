@@ -1,0 +1,26 @@
+{
+ "fajlok": [
+  {
+   "ut": "elektromos-kormanyzar-hiba.html",
+   "elotte": "uj",
+   "sha256": "1747d446a245e2bf6fc9ea508857f292d88d51673da76e89ce90fc123d457831"
+  },
+  {
+   "ut": "gyujtaskapcsolo-javitas.html",
+   "elotte": "cf58a745c8eab2fb8fa5448d908171d009556ded1cdb6689367d3b0b1f5fdeab",
+   "sha256": "dbb1f34e570a9ca740e3d8abf3b1f3cdd47e9cb1dbe01a53ef04d4bc596f2b4a"
+  },
+  {
+   "ut": "markak/volkswagen-audi-skoda-seat-gyujtaskapcsolo.html",
+   "elotte": "6e38c195c0c3396298d881c44420f6652901099dd3d6a0c552975e07e676b321",
+   "sha256": "fbcab0c26adc9815c1144be924c6016da2e3071aff685e51bca89c9bbc1031a9"
+  }
+ ],
+ "sitemap_uj": [
+  {
+   "loc": "https://www.akulcsos.hu/elektromos-kormanyzar-hiba.html",
+   "lastmod": "2026-12-12",
+   "priority": "0.8"
+  }
+ ]
+}
