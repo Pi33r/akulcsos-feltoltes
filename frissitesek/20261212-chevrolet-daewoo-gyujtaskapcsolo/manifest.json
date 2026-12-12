@@ -1,0 +1,50 @@
+{
+ "fajlok": [
+  {
+   "ut": "markak/chevrolet-daewoo-gyujtaskapcsolo.html",
+   "elotte": "uj",
+   "sha256": "43f2c15a916a4da88ba5a8ee57deed4bb09a45060675aee79311f9c4d5e7a47f"
+  },
+  {
+   "ut": "markak/chevrolet-daewoo.html",
+   "elotte": "7ac8b5b6f1ddcb42081c06ed56ab40a2c9e4d09be02702d2231b98c56bbe7976",
+   "sha256": "afe42a871f5ea58f1e72809392ef85ea38ba479fb527d8bef385c0949b170178"
+  },
+  {
+   "ut": "gyujtaskapcsolo-javitas.html",
+   "elotte": "a0f49d4e440684f4f0f805473a7e246f7d2c3deff0356aa40d3c2dc98eef2611",
+   "sha256": "0eb39f65752653e9afab3e626f0500a0f228ebd785243df1cbb3195f772b9f4f"
+  },
+  {
+   "ut": "markak/opel-gyujtaskapcsolo.html",
+   "elotte": "b4cca2e52a2abf41cc374d5a932b30280ca966abdcbd6d3b019a279e301373ab",
+   "sha256": "d9098394cc97f5e69de1f03d3905030705f30326a9e383e9f0844dfd6e9495f1"
+  },
+  {
+   "ut": "markak/honda-gyujtaskapcsolo.html",
+   "elotte": "1a0ebaac130b79474d2f6884c6762c55a6658f9958ec3e685f008c7724108d2d",
+   "sha256": "6aba69b3e66d8b6931c77327f1736b01d595dc2e73d60749ae573ac14443544f"
+  }
+ ],
+ "sitemap_uj": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/chevrolet-daewoo-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12",
+   "priority": "0.7"
+  }
+ ],
+ "sitemap_datum": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/chevrolet-daewoo.html",
+   "lastmod": "2026-12-12"
+  },
+  {
+   "loc": "https://www.akulcsos.hu/markak/opel-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12"
+  },
+  {
+   "loc": "https://www.akulcsos.hu/markak/honda-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12"
+  }
+ ]
+}

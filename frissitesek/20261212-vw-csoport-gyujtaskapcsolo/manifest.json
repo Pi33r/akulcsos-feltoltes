@@ -1,0 +1,87 @@
+{
+ "fajlok": [
+  {
+   "ut": "markak/volkswagen-audi-skoda-seat-gyujtaskapcsolo.html",
+   "elotte": "uj",
+   "sha256": "6e38c195c0c3396298d881c44420f6652901099dd3d6a0c552975e07e676b321"
+  },
+  {
+   "ut": "markak/volkswagen-audi-skoda-seat.html",
+   "elotte": "10de42a5dff9bb7f121cf635bc86226d48772146e417c088e9c20d0497da8ff0",
+   "sha256": "92247e9ebf31d8344173bf82424a7f9cfd395592d8a3187869a6a061f6f04aa1"
+  },
+  {
+   "ut": "gyujtaskapcsolo-javitas.html",
+   "elotte": "0eb39f65752653e9afab3e626f0500a0f228ebd785243df1cbb3195f772b9f4f",
+   "sha256": "cf58a745c8eab2fb8fa5448d908171d009556ded1cdb6689367d3b0b1f5fdeab"
+  },
+  {
+   "ut": "markak/ford-gyujtaskapcsolo.html",
+   "elotte": "8870077902f681083a7a5c9b60d4f8554ce0527778e6350e5b930d1fbe8f4e72",
+   "sha256": "c73cdcec06e5e9d4339736519f031587bdbc14d6a8efee1bdddd3b82931e4b55"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/ford-transit-immobilizer-hiba.jpg",
+   "elotte": "uj",
+   "sha256": "079fa834777c58fff9b0a96e5555b74511edb60611f874d2b28f7788978c6a9b"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/kis/ford-transit-immobilizer-hiba.jpg",
+   "elotte": "uj",
+   "sha256": "d6609a0fa85ce89ec9437a632f40e51c01a5de8861a534e2871650e793363528"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/kis/vw-gyujtaskapcsolo-csere-autoban.jpg",
+   "elotte": "uj",
+   "sha256": "4d19eb27fd381e8d8f4ce8bc25f4bd794731e57a4e033d280bd92fc7a28e95b2"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/kis/vw-gyujtaskapcsolo-kormanyzar-egyseg.jpg",
+   "elotte": "uj",
+   "sha256": "58cd4f517030e4262c926c35199982c2568bb2c0c94870de4a778ed9ff0b1ad0"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/vw-gyujtaskapcsolo-csere-autoban.jpg",
+   "elotte": "uj",
+   "sha256": "8f7888f22141b8271e8c9d715adb5a73846c88caf9e2cc24dd881efbb842dd1b"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/vw-gyujtaskapcsolo-kormanyzar-egyseg.jpg",
+   "elotte": "uj",
+   "sha256": "72693b3c644f9554e964ba41fbd82f10b3a907fbc0aac665a14745cc6cb1c4c7"
+  },
+  {
+   "ut": "kepek/kulcskeszites/kis/vw-atszakadt-kulcs-elol.jpg",
+   "elotte": "uj",
+   "sha256": "26c490ca708a11c50c1f2e311dbc9669717052e2d4d5d374629fdc02d256980a"
+  },
+  {
+   "ut": "kepek/kulcskeszites/kis/vw-atszakadt-kulcs-hatul.jpg",
+   "elotte": "uj",
+   "sha256": "a7c59db7dca962f2043dfd855d324f451d2cb56d949d4398b6c18b86ed16a5dd"
+  },
+  {
+   "ut": "kepek/kulcskeszites/vw-atszakadt-kulcs-elol.jpg",
+   "elotte": "uj",
+   "sha256": "465b783aea030fa96c220b1ba17ed40cebd6c5992b7fa2f760450ffd755f23a2"
+  },
+  {
+   "ut": "kepek/kulcskeszites/vw-atszakadt-kulcs-hatul.jpg",
+   "elotte": "uj",
+   "sha256": "a5fb163ab5ab4680d6ce30c175c15387839e61d48f8d9fe5577f143993e7605f"
+  }
+ ],
+ "sitemap_uj": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/volkswagen-audi-skoda-seat-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12",
+   "priority": "0.7"
+  }
+ ],
+ "sitemap_datum": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/volkswagen-audi-skoda-seat.html",
+   "lastmod": "2026-12-12"
+  }
+ ]
+}
