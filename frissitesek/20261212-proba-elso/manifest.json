@@ -1,0 +1,21 @@
+{
+ "fajlok": [
+  {
+   "ut": "markak/honda-gyujtaskapcsolo.html",
+   "elotte": "1a0ebaac130b79474d2f6884c6762c55a6658f9958ec3e685f008c7724108d2d",
+   "sha256": "1a0ebaac130b79474d2f6884c6762c55a6658f9958ec3e685f008c7724108d2d"
+  },
+  {
+   "ut": "kepek/kulcskeszites/kis/honda-bicskakulcs-uj.jpg",
+   "elotte": "cfc5ba46d6905a12ffeda9207c9ead6fd1ff7f432da958dc9f1822e08c51ca72",
+   "sha256": "cfc5ba46d6905a12ffeda9207c9ead6fd1ff7f432da958dc9f1822e08c51ca72"
+  }
+ ],
+ "proba": true,
+ "sitemap_datum": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/honda-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12"
+  }
+ ]
+}
