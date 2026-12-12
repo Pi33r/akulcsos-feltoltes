@@ -1,0 +1,66 @@
+{
+ "fajlok": [
+  {
+   "ut": "markak/ford-gyujtaskapcsolo.html",
+   "elotte": "uj",
+   "sha256": "8870077902f681083a7a5c9b60d4f8554ce0527778e6350e5b930d1fbe8f4e72"
+  },
+  {
+   "ut": "markak/ford.html",
+   "elotte": "6971b356f1ae53bf118d58c81c6a6ed7d0bc36bc3b889411094e8924fd97b673",
+   "sha256": "7d96012c8b633b59590ecb8ab0b68936f4e35e6b10c386575ca7553b13ee6ff1"
+  },
+  {
+   "ut": "gyujtaskapcsolo-javitas.html",
+   "elotte": "c113b98f2615c39ece9e28a27be7a93a36bf6541889cc13d96b9953e8cf16a4c",
+   "sha256": "a0f49d4e440684f4f0f805473a7e246f7d2c3deff0356aa40d3c2dc98eef2611"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/ford-gyujtaskapcsolo-kiszerelve.jpg",
+   "elotte": "uj",
+   "sha256": "a528562654841b7c5d71713f24d5b081372dbcc37c0c0cb2c7c614cde67b58ed"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/kis/ford-gyujtaskapcsolo-kiszerelve.jpg",
+   "elotte": "uj",
+   "sha256": "5b0e530639c273035e8f6ac4b138dd03895909ab9d9ec3072ec68b1fff66f879"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/ford-gyujtaskapcsolo-szetszedve.jpg",
+   "elotte": "uj",
+   "sha256": "4f046f5ba462fe650d5909b5fa203c08e0880fc1690e09aee2be561cd3b31f4c"
+  },
+  {
+   "ut": "kepek/gyujtaskapcsolo/kis/ford-gyujtaskapcsolo-szetszedve.jpg",
+   "elotte": "uj",
+   "sha256": "686b28161de2568a7ecf5b5d444b32d8e03c4c1b057488bf302aea79dd68fb04"
+  },
+  {
+   "ut": "kepek/kulcskeszites/ford-kopott-es-uj-kulcs.jpg",
+   "elotte": "uj",
+   "sha256": "227d5cbcfacc47a10a39d9d75273e6e11162a08c67e8961a945159d5c42ce07c"
+  },
+  {
+   "ut": "kepek/kulcskeszites/kis/ford-kopott-es-uj-kulcs.jpg",
+   "elotte": "uj",
+   "sha256": "3094882c7bbeed32808a3287f8b6b579dd645b47a45295606f9f86e41c049d50"
+  }
+ ],
+ "sitemap_uj": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/ford-gyujtaskapcsolo.html",
+   "lastmod": "2026-12-12",
+   "priority": "0.7"
+  }
+ ],
+ "sitemap_datum": [
+  {
+   "loc": "https://www.akulcsos.hu/markak/ford.html",
+   "lastmod": "2026-12-12"
+  },
+  {
+   "loc": "https://www.akulcsos.hu/gyujtaskapcsolo-javitas.html",
+   "lastmod": "2026-12-12"
+  }
+ ]
+}
